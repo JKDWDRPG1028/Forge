@@ -3,3 +3,5 @@ Extract all files together. Open index.html in a desktop browser, or host the fo
 Version 1.1: fatigue-aware exercise sequencing and muscle-specific recovery estimates (24–96 hours). Readiness inputs are in Recovery. Existing recovery timestamps are preserved; new rules apply to newly completed workouts. Ordering assumes three working sets per exercise and uses heuristic muscle overlap, not measured fatigue. Baselines and modifiers are programming choices, not validated muscle-specific biological deadlines. Automatic learning from individual performance is not implemented. Export a backup before updating; restore it if the new app uses a different storage origin.
 
 Version 1.2: Daily creatine and protein checkboxes, daily protein grams, body weight logging and history. All are included in JSON backups. Nutrition tracking does not award XP.
+
+Version 1.9: independent live recovery colors and muscle detail countdowns. Colors indicate elapsed estimated recovery windows, not measured readiness. Older timers use workout history where available.
