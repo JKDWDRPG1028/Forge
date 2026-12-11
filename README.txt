@@ -5,3 +5,7 @@ Version 1.1: fatigue-aware exercise sequencing and muscle-specific recovery esti
 Version 1.2: Daily creatine and protein checkboxes, daily protein grams, body weight logging and history. All are included in JSON backups. Nutrition tracking does not award XP.
 
 Version 1.9: independent live recovery colors and muscle detail countdowns. Colors indicate elapsed estimated recovery windows, not measured readiness. Older timers use workout history where available.
+
+V2.2: dynamic recovery, 20 rank paths, discipline rank achievements. Existing data key and XP thresholds unchanged. Export before updating.
+
+V2.3: revised metal tiers; XP thresholds and saved data unchanged. Osmium omitted to retain ten tiers and the Adamantine finale.
