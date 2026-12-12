@@ -3,3 +3,5 @@ Upload all files to the existing GitHub Pages directory. Export your existing da
 Remaining work: historical workout editing/recalculation, full knowledge rewrite, adaptive recovery evidence improvements, permanent achievement dates, comprehensive browser and migration testing.
 
 V4.1: validated startup and snapshot recovery, pre-restore recovery control, bodyweight PR tolerance (2 lb or 2%), daily split bonus limits, distinct-session recovery evidence, cached comparisons, consistent effective-volume recommendations, readiness draft retention, optional custom cardio muscles, minimized rest dock and workout input drafts. Existing XP and storage key retained. Recovery estimates are heuristic. Export a backup before updating.
+
+V4.2: muscle-specific readiness with independent severity, localized recommendation and recovery adjustments, Fair sleep option, and readiness history for cardio and lifting. Assessments alone do not change countdowns. Legacy global soreness is retained for old records.
