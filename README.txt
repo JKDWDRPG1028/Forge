@@ -17,3 +17,5 @@ Version 3.0: browse calendar months and select dates to view completed workout s
 Version 3.1: Data > Warrior identity switches Spartan/Valkyrie appearance and rank library without changing progression. Monthly weight reminder uses calendar-month anniversary; latest recorded weight is an estimate for new bodyweight sets. Existing saves default to Spartan.
 
 3.2: Norse Einherjar male identity, ranks and achievement display names. Existing spartan storage token retained for compatibility. Valkyrie unchanged.
+
+3.3: Refined Norse rank names; no progression changes. Valkyrie ranks unchanged.
