@@ -9,3 +9,5 @@ Version 1.9: independent live recovery colors and muscle detail countdowns. Colo
 V2.2: dynamic recovery, 20 rank paths, discipline rank achievements. Existing data key and XP thresholds unchanged. Export before updating.
 
 V2.3: revised metal tiers; XP thresholds and saved data unchanged. Osmium omitted to retain ten tiers and the Adamantine finale.
+
+Version 2.9: pre-workout readiness confirmation; both daily soreness and sleep must be recorded. Existing active sessions resume normally.
