@@ -1,3 +1,5 @@
 FORGE 4.0 — stabilization update
 Upload all files to the existing GitHub Pages directory. Export your existing data before updating. Storage key forge-v1 remains unchanged. Existing XP is not recalculated. New daily set and cardio XP caps apply to future workouts. Recovery and effective volume are heuristic estimates. Protein goal defaults to 150 g for new entries and is adjustable. Backup date records export request, not confirmed download. Internal snapshots are not substitutes for external backups.
 Remaining work: historical workout editing/recalculation, full knowledge rewrite, adaptive recovery evidence improvements, permanent achievement dates, comprehensive browser and migration testing.
+
+V4.1: validated startup and snapshot recovery, pre-restore recovery control, bodyweight PR tolerance (2 lb or 2%), daily split bonus limits, distinct-session recovery evidence, cached comparisons, consistent effective-volume recommendations, readiness draft retention, optional custom cardio muscles, minimized rest dock and workout input drafts. Existing XP and storage key retained. Recovery estimates are heuristic. Export a backup before updating.
