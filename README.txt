@@ -13,3 +13,5 @@ V2.3: revised metal tiers; XP thresholds and saved data unchanged. Osmium omitte
 Version 2.9: pre-workout readiness confirmation; both daily soreness and sleep must be recorded. Existing active sessions resume normally.
 
 Version 3.0: browse calendar months and select dates to view completed workout sets, XP, duration and recovery journal entries.
+
+Version 3.1: Data > Warrior identity switches Spartan/Valkyrie appearance and rank library without changing progression. Monthly weight reminder uses calendar-month anniversary; latest recorded weight is an estimate for new bodyweight sets. Existing saves default to Spartan.
