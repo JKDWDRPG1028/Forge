@@ -5,3 +5,5 @@ Remaining work: historical workout editing/recalculation, full knowledge rewrite
 V4.1: validated startup and snapshot recovery, pre-restore recovery control, bodyweight PR tolerance (2 lb or 2%), daily split bonus limits, distinct-session recovery evidence, cached comparisons, consistent effective-volume recommendations, readiness draft retention, optional custom cardio muscles, minimized rest dock and workout input drafts. Existing XP and storage key retained. Recovery estimates are heuristic. Export a backup before updating.
 
 V4.2: muscle-specific readiness with independent severity, localized recommendation and recovery adjustments, Fair sleep option, and readiness history for cardio and lifting. Assessments alone do not change countdowns. Legacy global soreness is retained for old records.
+
+V4.3: Calendar automatically labels past days without workouts as Rest Day from the first recorded workout onward. These are inferred labels, not saved workouts; no XP or recovery changes. Today and future dates are not automatically classified.
