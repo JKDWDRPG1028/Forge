@@ -6,4 +6,6 @@ V4.1: validated startup and snapshot recovery, pre-restore recovery control, bod
 
 V4.2: muscle-specific readiness with independent severity, localized recommendation and recovery adjustments, Fair sleep option, and readiness history for cardio and lifting. Assessments alone do not change countdowns. Legacy global soreness is retained for old records.
 
-V4.3: Calendar automatically labels past days without workouts as Rest Day from the first recorded workout onward. These are inferred labels, not saved workouts; no XP or recovery changes. Today and future dates are not automatically classified.
+V4.4: Calendar automatically labels past days without workouts as Rest Day from the first recorded workout onward. These are inferred labels, not saved workouts; no XP or recovery changes. Today and future dates are not automatically classified.
+
+V4.4: Daily readiness in Recovery Forge, shared with workout planning and calendar history. Zero additional cardio fatigue leaves existing timers unchanged.
