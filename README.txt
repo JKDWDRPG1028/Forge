@@ -13,3 +13,5 @@ V4.4: Daily readiness in Recovery Forge, shared with workout planning and calend
 V4.5: Norse artwork, root-level WebP files, visual-only toggle stored separately. Upload every file together. Existing training data unchanged.
 
 V4.6 Adaptive Readiness: separate 12h moderate / 24h severe soreness holds, once per severity per muscle per local day; escalation allowed, no shortening or stacking, calendar audit trail. Training deadlines and learning remain separate. Existing artwork retained.
+
+V4.7: Custom completion up to 30 XP for 3 exercises, 6 qualifying sets and all planned exercises completed with qualifying sets. PPL rotation remains PPL-only. Independent soreness cycling starts at Mild. Readiness deadline index is rebuilt on state replacement or extension. Historical XP unchanged. Timed resistance not added.
