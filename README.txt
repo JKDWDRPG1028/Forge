@@ -23,3 +23,5 @@ V4.9: Norse SVG warrior redesign, with braided hair, beard, leather trim and sha
 V5.0: four root-level character artworks with independently selectable translucent muscle overlays. Overlay alignment is illustrative, not anatomical measurement.
 
 V5.1: individually traced front/back character muscle contours, softer borderless overlays. Artwork and saved data unchanged. Some muscle regions are approximated over clothing; mirrored sides are approximate.
+
+V5.2: brighter recovery green, subtle muscle dividers and persistent white selected-muscle outline on both views. Artwork and muscle paths unchanged.
