@@ -19,3 +19,5 @@ V4.7: Custom completion up to 30 XP for 3 exercises, 6 qualifying sets and all p
 V4.8: Choose exercises groups by largest allocation, including custom exercises. Ties follow muscle list order. Selection counts and expanded groups retained during planning. No changes to training calculations or saved schema.
 
 V4.9: Norse SVG warrior redesign, with braided hair, beard, leather trim and shaded muscle regions. Existing selectable muscle paths and recovery behavior retained.
+
+V5.0: four root-level character artworks with independently selectable translucent muscle overlays. Overlay alignment is illustrative, not anatomical measurement.
