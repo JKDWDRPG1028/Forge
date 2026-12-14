@@ -15,3 +15,5 @@ V4.5: Norse artwork, root-level WebP files, visual-only toggle stored separately
 V4.6 Adaptive Readiness: separate 12h moderate / 24h severe soreness holds, once per severity per muscle per local day; escalation allowed, no shortening or stacking, calendar audit trail. Training deadlines and learning remain separate. Existing artwork retained.
 
 V4.7: Custom completion up to 30 XP for 3 exercises, 6 qualifying sets and all planned exercises completed with qualifying sets. PPL rotation remains PPL-only. Independent soreness cycling starts at Mild. Readiness deadline index is rebuilt on state replacement or extension. Historical XP unchanged. Timed resistance not added.
+
+V4.8: Choose exercises groups by largest allocation, including custom exercises. Ties follow muscle list order. Selection counts and expanded groups retained during planning. No changes to training calculations or saved schema.
