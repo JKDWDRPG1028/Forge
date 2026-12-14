@@ -29,3 +29,5 @@ V5.2: brighter recovery green, subtle muscle dividers and persistent white selec
 V5.3: Codex unlocks by discipline level; previously studied entries remain accessible. New stone-lifting PNG icons. Existing iOS home-screen shortcuts may need to be re-added after exporting a backup.
 
 V5.4: derived overall soreness, readiness hold color progression, 100 distinct Codex lessons (existing studied indices retained), discipline history in Extra, Uruz anvil icons.
+
+V5.5: Asgardian visual skin, root-level SVG corner ornaments and CSS. Existing artwork toggle also controls new skin. No changes to application logic or storage.
