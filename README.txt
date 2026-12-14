@@ -21,3 +21,5 @@ V4.8: Choose exercises groups by largest allocation, including custom exercises.
 V4.9: Norse SVG warrior redesign, with braided hair, beard, leather trim and shaded muscle regions. Existing selectable muscle paths and recovery behavior retained.
 
 V5.0: four root-level character artworks with independently selectable translucent muscle overlays. Overlay alignment is illustrative, not anatomical measurement.
+
+V5.1: individually traced front/back character muscle contours, softer borderless overlays. Artwork and saved data unchanged. Some muscle regions are approximated over clothing; mirrored sides are approximate.
