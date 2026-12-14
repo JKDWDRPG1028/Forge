@@ -11,3 +11,5 @@ V4.4: Calendar automatically labels past days without workouts as Rest Day from 
 V4.4: Daily readiness in Recovery Forge, shared with workout planning and calendar history. Zero additional cardio fatigue leaves existing timers unchanged.
 
 V4.5: Norse artwork, root-level WebP files, visual-only toggle stored separately. Upload every file together. Existing training data unchanged.
+
+V4.6 Adaptive Readiness: separate 12h moderate / 24h severe soreness holds, once per severity per muscle per local day; escalation allowed, no shortening or stacking, calendar audit trail. Training deadlines and learning remain separate. Existing artwork retained.
