@@ -31,3 +31,5 @@ V5.3: Codex unlocks by discipline level; previously studied entries remain acces
 V5.4: derived overall soreness, readiness hold color progression, 100 distinct Codex lessons (existing studied indices retained), discipline history in Extra, Uruz anvil icons.
 
 V5.5: Asgardian visual skin, root-level SVG corner ornaments and CSS. Existing artwork toggle also controls new skin. No changes to application logic or storage.
+
+V5.6: Optional exclusions (up to three) affect only overall level. Qualifying Legs or completed Custom with full Legs coverage earns +20 discipline and +15 conditioning XP once per local day, prospectively.
