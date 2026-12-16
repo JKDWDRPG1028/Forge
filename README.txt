@@ -1,3 +1,15 @@
+FORGE V7.4.1 — WARRIOR'S LEGACY DISCLOSURE FIX
+=============================================
+Warrior's Legacy starts collapsed when entering Equipment or Explore.
+Selecting equipment, changing a recipe, changing blessings or performing
+other actions within that view preserves the current disclosure state.
+Leaving and re-entering the view starts collapsed again.
+No gameplay, equipment, workout, recovery, artwork or saved data changes.
+
+For V7.4 users, extract the update-only ZIP and upload all four files
+to your existing GitHub Pages directory. Otherwise use the full ZIP.
+Export a backup before updating and keep the same published address.
+
 FORGE V7.4 — THE WARRIOR'S ARSENAL
 =================================
 Installation: Export progress in Data first. If you already run V7.3.1,
