@@ -1,3 +1,66 @@
+FORGE V7.6 — HEARTH & HARVEST
+=============================
+Settlement > Mead hall: construct a Wayfarer's Inn when the local Hall
+reaches level 2. Upgrade through three tiers at Hall levels 2, 3 and 5,
+using silver and materials. Each inn welcomes a randomly selected traveler
+from a shared pool of 90 unique fictional Norse-inspired short tales
+across six categories. The first traveler arrives in 1–2 hours; later
+visitors arrive in 10–18, 7–12 or 4–8 hours depending on the inn tier.
+Visitors wait until heard, and no tale can be collected twice across
+settlements. Each new tale builds the global Saga Archive, illustrated
+at 1, 30 and 60 collected tales. At 15, 45 and 75 recorded tales, sea
+ration costs for extended voyages decrease by 10%, 15% and 20%.
+The stories are original fantasy, not historical teachings.
+
+Settlement > Farm: build a Hearth Garden at Hall level 2 and upgrade
+through three stages, adding two, three and then four independently
+planted plots. Eight crops unlock across the tiers: barley (4h), peas
+(6h), turnips (2h); rye (8h), oats (12h), cabbage (10h); carrots (16h)
+and apples (24h). Seed costs 2–8 Silver. Crop growth times are game
+values, not real growing advice. Bone meal is an optional fertilizer at
+planting: pay 4 extra Silver to shorten the entire growth timer by 20%.
+It does not increase yield and cannot be applied twice. Crops grow while
+offline, never spoil and must be harvested manually. Farm upgrades
+increase future yields, not crops already planted. The shared pantry
+turns harvested crops into sea rations at 1–3 rations per crop.
+
+Harbor > Plan voyage: choose standard or +25%, +50% or +100% duration.
+Each extension costs sea rations and one ordinary Embarkment Token (not
+an extra token). Extra valuables equal the floor of base cargo times
+extension fraction. Options that add no cargo are disabled. The loot
+rarity and original materials, regional goods and voyage seals are
+unchanged; crew reductions still apply. Silver, seeds and materials
+are virtual only. Farm and inn activity does not create workout XP,
+resume Hearthmarks, consume Hearthmarks, or change recovery timers.
+Sea rations do not replace the dungeon's original provisions.
+
+Original Norse-inspired artwork: two optimized transparent WebP atlases
+contain the three staged designs for each of the inn, farm and archive,
+eight distinct crop icons and four traveler portraits. Generated from
+prompts for grounded timber-and-masonry pixel art in the prior game's
+perspective and lighting. Art is displayed in the illustrated Harbor
+districts and the new dedicated tabs, and cached with the app. Files
+are art-heritage-buildings-v76.webp and art-heritage-items-v76.webp.
+No runtime artwork service, external image requests or nested folders.
+
+Verification: automated V7.5 save migration with active voyage and
+dungeon, all 90 unique stories, eight crops, building gates, timers,
+bone meal cost and duration, offline harvest, exact ration conversion,
+voyage extension and crew timing, multiple settlements, duplicate and
+early action prevention, corrupted save rejection, existing workout,
+micro-training, equipment, cosmetics and collapse regression suites.
+Image atlases visually inspected. Browser test attempted; Chromium
+binary unavailable, so real browser and iPhone interaction unverified.
+
+Installation: export progress first. If you already run V7.5, extract
+the update-only ZIP and upload its nine individual root-level files to
+the SAME GitHub Pages location. Otherwise extract the full ZIP and
+upload all files. Replace matching files; old unused script files can
+remain. Keep your existing Pages URL and browser storage, refresh or
+reopen after deployment, and export a fresh backup when V7.6 loads.
+Existing V7.5 data migrates automatically; do not restore an older
+backup unless necessary. Older versions cannot validate V7.6 progress.
+
 FORGE V7.5 — MICRO-TRAINING
 ===========================
 Train > Micro-Training opens an optional quick-log panel. Select an exercise

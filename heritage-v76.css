@@ -1,0 +1,23 @@
+/* Compact illustrated districts, all artwork is in two cached WebP atlases. */
+.h76-sprite{background-repeat:no-repeat;background-size:300% 300%;aspect-ratio:11/8;min-width:0;display:block}
+.h76-building>.h76-building{background-image:url(art-heritage-buildings-v76.webp);max-width:100%;height:auto;aspect-ratio:11/8}
+.h76-sprite.h76-building{background-image:url(art-heritage-buildings-v76.webp);background-size:300% 300%;width:100%;aspect-ratio:11/8}
+.h76-sprite.h76-item{background-image:url(art-heritage-items-v76.webp);background-size:400% 300%;aspect-ratio:1;min-width:0;width:86px;flex:none}
+.h76-building>.h76-sprite{max-width:480px;margin:0 auto;background-color:transparent}
+.h76-locked{opacity:.55;filter:saturate(.55)}
+.h76-guest{align-items:center;gap:12px;flex-wrap:nowrap}
+.h76-guest>.h76-item{width:112px}
+.h76-guest p{margin:4px 0}
+.h76-crop-row{flex-wrap:nowrap;align-items:center}
+.h76-pantry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.h76-pantry>.panel{margin:0;padding:8px;min-width:0;overflow-wrap:anywhere}
+.h76-pantry .h76-item{width:min(100%,86px);margin:0 auto 4px}
+.h76-pantry small,.h76-district small{display:block}
+.h76-pantry .row{gap:4px;margin-top:6px}
+.h76-pantry button,.h76-district button{font-size:.82em;min-width:0;padding:6px}
+.h76-district{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.h76-district button{overflow-wrap:anywhere;text-align:center}
+.h76-district .h76-sprite{width:100%;margin:0}
+.h76-district b{display:block}
+.h76-building h3{margin:3px 0 6px}
+.h76-building select,.st-page select{max-width:100%}
