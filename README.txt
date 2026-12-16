@@ -1,3 +1,38 @@
+FORGE V7.3 — HEARTH & HERITAGE
+=============================
+Export your existing progress from Data before installing. Extract the ZIP
+and upload every file into the same GitHub Pages directory, replacing matching
+files. Commit and reopen the same website. Do not clear site storage.
+
+- Hearthmarks: a new home starts with the existing 96-hour grace period.
+  After that, only a completed logged lifting or cardio workout extends
+  income. Light working sets count; readiness, recovery notes and warmups
+  alone do not. No retroactive income in inactive gaps. Already-earned marks
+  and income accrued under the old rules through migration are retained.
+- Shield/sail prices are now 45, 100, 200, 350 and 600 Hearthmarks by tier.
+  Already-owned designs stay owned; existing mastery gates stay in effect.
+- Gallery adds 10 wood finishes, 10 banners and 9 grounds styles (including
+  the respective default options). Preview and purchase once, then equip
+  on individual available ships or settlements. Cosmetics do not change
+  XP, combat, income rate, loot or sailing time. Original image assets kept.
+- Extra: Personalized Warrior Progression opens collapsed; selecting an
+  exclusion keeps the panel open until navigation.
+- Train > Custom exercise library: create, edit name/category/type/muscle
+  allocations and delete. A movement with past records is archived instead
+  of destroying its training history; it can be restored. Edits affect
+  future workouts only; a rename starts a separate named PR series. Prior
+  workout set allocations and recorded XP/recovery/PRs stay intact.
+  Finish or abandon an active session before editing/deleting library entries.
+- No new art downloads, services, fees or external dependencies.
+  Tested V7.1/V7.2 migration, readiness and rest gaps, light workout
+  restart and exact 96-hour cutoff, prices/ownership/equip, custom
+  create/edit/archive/restore/delete, backup validation/rollback, all tabs,
+  180-day training profiles, and native canvas rendering of all 70
+  ship-tier/wood combinations plus banner/grounds variations. Physical
+  iPhone and full live browser execution were unavailable.
+
+Historical V7.2 and earlier notes follow; superseded where different.
+--------------------------------------------------------------
 FORGE V7.2 — THE WARRIOR'S LEGACY
 =================================
 Installation: export your current progress JSON first. Extract the ZIP and
