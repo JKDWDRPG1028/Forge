@@ -1,3 +1,46 @@
+FORGE V7.2 — THE WARRIOR'S LEGACY
+=================================
+Installation: export your current progress JSON first. Extract the ZIP and
+upload ALL individual files directly to your existing GitHub Pages directory.
+Replace matching files, commit changes, and open the same site URL. Do not
+delete website storage or reset progress. The archive contains no folders.
+
+V7.2 changes:
+- Fitness earns shared embarkment credit: 100 eligible XP per token, half of
+  earned cardio Conditioning XP eligible, daily game-only credit cap 400.
+  Future same-day PR XP is incremental per exercise, preventing session
+  splitting from multiplying rewards. Prior XP and token balances retained.
+- Choose two of six training-based blessings; tiers at 2/4/7/10/15/25.
+  Overall Warrior level provides modest capped health/skill benefit.
+  No exercise or overall rank is mandatory. Stats and gear traits snapshot
+  when launching a saga. Oathstrike is a limited-use game ability.
+- Free introductory mission, then Normal/Heroic/Mythic 1/2/3 tokens.
+  Alternative access gates, boss phases, piercing attacks, revised mitigation,
+  distinct rune puzzles, event choices, scouting, loot and first-clear rewards.
+- Voyage seals, regional goods and eight regional specialties; alternative
+  seal purchase. Legendary crafting costs one seal; Mythic needs three seals
+  plus an appropriate Heroic boss blueprint. Previously owned gear retained.
+- Settlement charters, premium cosmetic eligibility, sustained-training
+  recruitment alternatives, companion talents, difficulty contracts and
+  honorary Legacy oaths without resets. Fishing is now once per 24 hours,
+  up to four sellable fish; surplus becomes optional expedition provisions.
+- Old active dungeons keep their original combat, loot and token rules.
+  Old voyages and fishing claims retain original rewards. Existing assets,
+  history, exclusions, ranks, settlements and save key remain intact.
+- V7.1 artwork assets are unchanged. No new remote assets or dependencies.
+  All game balances are fictional; exercise/recovery decisions do not depend
+  on game rewards. Rest remains allowed. No physical progress lost on defeat.
+
+Verification: genuine V7.1 save migration, active trips and battles, backup
+restore, conflicted save rollback, all tabs, multi-home three-slot sailing,
+crafting, market, ability and stale action validation; 180-day PPL, Custom,
+and cardio-only fitness simulations; 150 normal campaigns, 100 extended
+untrained campaigns, 100 trained campaigns, seeded isolated encounters;
+native canvas render of all existing game art. Actual devices and human
+playtesting were not available. Economy numbers may warrant later tuning.
+
+Earlier release notes (historical, superseded where different):
+--------------------------------------------------------------
 FORGE 4.0 — stabilization update
 Upload all files to the existing GitHub Pages directory. Export your existing data before updating. Storage key forge-v1 remains unchanged. Existing XP is not recalculated. New daily set and cardio XP caps apply to future workouts. Recovery and effective volume are heuristic estimates. Protein goal defaults to 150 g for new entries and is adjustable. Backup date records export request, not confirmed download. Internal snapshots are not substitutes for external backups.
 Remaining work: historical workout editing/recalculation, full knowledge rewrite, adaptive recovery evidence improvements, permanent achievement dates, comprehensive browser and migration testing.

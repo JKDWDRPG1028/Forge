@@ -1,0 +1,5 @@
+.l72-legacy{border-color:#a28355}
+.l72-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.l72-perk{background:#211c18;border:1px solid #735638;border-radius:7px;padding:9px;display:flex;flex-direction:column;gap:5px;font-size:.9em}
+.l72-perk b{color:#e1b879}.l72-perk small{line-height:1.25}.l72-perk label{margin:3px 0 0}
+@media(max-width:350px){.l72-grid{grid-template-columns:1fr}}
