@@ -1,3 +1,20 @@
+FORGE V7.6.1 — PUSH ART REFINEMENT
+================================
+Visual-only adjustment: the Push artwork now depicts a standing stone-weighted
+overhead press, replacing the deadlift-like image. The new 336 x 168 WebP is
+approximately 13 KB, smaller than the old 224 x 112 asset. The illustration
+was generated using the existing Norse banner as reference, preserving its
+warm firelight, timber-and-shield setting and Viking character while changing
+the exercise. The Push card aligns to the image top to keep the overhead
+weights visible on wide displays. The service worker cache version is updated.
+No changes to training, recovery, XP, game mechanics or saved data.
+
+Installation: export progress first. If running V7.6, upload the four
+individual files in the update-only ZIP to the same GitHub Pages directory,
+replacing matching files. Otherwise use the full ZIP. Refresh after deployment;
+use the existing URL and do not clear local storage. Artwork and package
+contents checked; actual iPhone display and deployment not tested.
+
 FORGE V7.6 — HEARTH & HARVEST
 =============================
 Settlement > Mead hall: construct a Wayfarer's Inn when the local Hall
