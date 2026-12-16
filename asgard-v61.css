@@ -1,0 +1,19 @@
+/* Asgardian skin: only active when Norse artwork is enabled. */
+body.norse{background:radial-gradient(ellipse at 50% 0,#3b3024 0,#171411 55%);}
+body.norse section,body.norse .panel,body.norse details{border-radius:3px;border:1px solid #8b683e;background:linear-gradient(145deg,#302820,#211d19 65%);box-shadow:inset 0 0 0 2px #171411,inset 0 0 0 3px #5d462c,0 3px 9px #0004;}
+body.norse main>section,body.norse main>.panel{padding:20px 15px;background-image:url(pixel-corner.png),url(pixel-tr.png),url(pixel-bl.png),url(pixel-br.png),linear-gradient(145deg,#302820,#211d19 65%);background-position:top left,top right,bottom left,bottom right,center;background-size:44px 44px,44px 44px,44px 44px,44px 44px,cover;background-repeat:no-repeat;}
+body.norse details,body.norse section .panel,body.norse section section{border-color:#705438;box-shadow:inset 0 0 0 2px #171411,inset 0 0 0 3px #493723;}
+body.norse nav{background:linear-gradient(#201b16,#15120f);border-bottom:2px solid #8b683e;box-shadow:0 4px 10px #0006;}
+body.norse nav button{border-radius:3px;border:1px solid #947043;background:linear-gradient(150deg,#3b3228,#211b16);box-shadow:inset 0 0 0 2px #20170f,inset 0 0 0 3px #5d462c;}
+body.norse nav button.active{background:linear-gradient(135deg,#f0ce8a,#ba8846);color:#21180e;box-shadow:inset 0 0 0 2px #5b3e20,inset 0 0 0 3px #e5bd78;}
+body.norse button:not(.active):not(.primary){border-radius:4px;}
+body.norse h2{border-bottom:0;padding-bottom:10px;background:linear-gradient(90deg,#9c7543, #e0b66c 48%,#9c7543) bottom/100% 1px no-repeat;}
+body.norse .bar{height:9px;border:1px solid #8a653b;border-radius:2px;background:#120f0c;box-shadow:inset 0 1px 3px #000;}
+body.norse .norse-banner{border-radius:3px;border:2px solid #a17b49;}
+body.norse #restDock{border:2px solid #a17b49;background:linear-gradient(#382b1e,#211a14);}
+body.norse button:focus-visible,body.norse summary:focus-visible{outline:2px solid #ffe0a0;outline-offset:2px;}
+@media(max-width:420px){body.norse main>section,body.norse main>.panel{padding:17px 12px;background-size:34px 34px,34px 34px,34px 34px,34px 34px,cover;}}
+
+/* Sprite artwork uses crisp nearest-neighbor rendering; training controls remain high-contrast. */
+body.norse header,body.norse .norse-banner,body.norse .norse-workout button,body.norse main>section,body.norse main>.panel,.real-warrior image,header img,.pixel-badge{image-rendering:pixelated}
+body.norse header{background-position:center 48%}body.norse section,body.norse details,body.norse .panel{border-radius:2px}body.norse .norse-workout button{min-height:94px;background-position:center;box-shadow:inset 0 0 0 2px #17141188}body.norse .norse-banner{border-radius:2px;border-width:2px}body.norse .real-warrior{background:#201613;border:1px solid #6d5238} .real-warrior g[data-m]{fill-opacity:.51}.real-warrior g[data-m]:hover,.real-warrior g[data-m]:focus{fill-opacity:.63}.real-warrior g[data-m][aria-pressed="true"]{fill-opacity:.62}.real-warrior g[data-m] path{stroke:#171a16;stroke-opacity:.85;stroke-width:1.35;vector-effect:non-scaling-stroke}.real-warrior .selection-outline path{stroke:#fff;stroke-width:2.1}.pixel-badge{width:21px;height:21px;vertical-align:middle;margin-right:3px;object-fit:contain}body.norse .st-resource{border-radius:2px}body.norse .st-scene-panel{background-image:url(pixel-corner.png),url(pixel-tr.png),url(pixel-bl.png),url(pixel-br.png),linear-gradient(145deg,#302820,#211d19 65%);background-position:top left,top right,bottom left,bottom right,center;background-size:32px 32px,32px 32px,32px 32px,32px 32px,cover;background-repeat:no-repeat;image-rendering:pixelated}
