@@ -1,3 +1,55 @@
+FORGE V7.5 — MICRO-TRAINING
+===========================
+Train > Micro-Training opens an optional quick-log panel. Select an exercise
+from the same grouped exercise library (including custom exercises), or tap
+Push-up, Pull-up or Bodyweight squat. The squat shortcut uses the existing
+squat definition in bodyweight mode to avoid splitting its XP cap or changing
+older exercise libraries. Enter resistance type, reps (1–300), and RIR (0–10).
+Confirm the set was actually completed, then log it. No timer or minimum
+duration; each set saves independently. The confirmation is self-reported,
+not independent proof of activity. Finish/discard a regular active workout
+before logging a micro-set to prevent overlapping session entries.
+
+XP: 10 base muscle XP for every valid micro-set, including high RIR, using the
+normal muscle allocation. A shared cap allows five base-XP-paying sets per
+exercise per local day, combining micro and normal sets. Further sets are
+recorded with recovery but zero base XP. Existing normal-session qualifying
+rules, daily 400 Embarkment XP cap, personal records and completion bonuses
+are unchanged. Micro-sets contribute to Embarkment Tokens and training days
+and resume Hearthmarks prospectively. They do not award formal workout,
+PR, rotation or leg-day bonuses. Hard sets (0–4 RIR) count in weekly qualifying
+volume; lighter sets are tracked separately. Micro-sets do not feed the
+formal performance-comparison/deload learning algorithm.
+
+Recovery: for each affected muscle, estimate a fresh normal three-set
+session at the same movement, resistance and RIR using existing exercise
+fatigue, learning and reported readiness factors. Add 10% of that reference
+window to remaining training recovery (rounded to milliseconds; 96h cap
+never shortens any existing deadline). If three-set reference load is below
+the normal recovery threshold, no window is added. Repeated micro-sets add
+small increments rather than resetting longer timers or anatomy colors.
+Existing independent moderate (12h minimum) and severe (24h minimum)
+readiness holds remain unchanged, including same-day non-stacking rules.
+These are configurable game estimates, not measurements of recovery or
+medical guidance.
+
+Progress has separate collapsible Micro-Training history, lifetime sets,
+reps and XP per exercise, and the most recent 100 entries. All entries are
+available in Calendar with a distinct Micro label; days with micro-training
+are not inferred rest days. Backup and restore preserve the entries.
+
+V7.4.1 verified migration, 10% recovery math, mixed daily caps, confirmation,
+high RIR, readiness holds, history/calendar, backup/reload, active dungeon,
+Hearthmark timing, and existing arsenal/fitness regression tests passed.
+Automated simulated DOM and JavaScript tests, not physical iPhone testing.
+
+Installation: export progress first. If running V7.4.1, extract the
+update-only ZIP and upload its four root-level files into the existing
+GitHub Pages directory. Otherwise use the full ZIP. Keep the same URL and
+do not clear browser storage.
+
+Earlier V7.4.1 notes follow.
+--------------------------------------------------------------
 FORGE V7.4.1 — WARRIOR'S LEGACY DISCLOSURE FIX
 =============================================
 Warrior's Legacy starts collapsed when entering Equipment or Explore.
