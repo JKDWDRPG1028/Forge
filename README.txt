@@ -1,3 +1,56 @@
+FORGE V7.4 — THE WARRIOR'S ARSENAL
+=================================
+Installation: Export progress in Data first. If you already run V7.3.1,
+the update-only archive contains eight root-level files. Otherwise extract
+the full archive. Upload the extracted files to the SAME GitHub Pages
+directory, replacing matching names. Keep your website address and do not
+clear site storage. Open the site again once Pages finishes deploying.
+
+The existing seven equipment slots and all 42 original item IDs are unchanged.
+Six additional slots, each with Common, Uncommon, Rare, Epic, Legendary and
+Mythic equipment, bring the total to 13 slots and 78 items:
+  Bracers   — stronger guard and a counter on the next strike after blocking.
+  Gauntlets — strike strength and guard penetration.
+  Cloak     — loot luck, heavy/piercing defense, and late-tier scouting.
+  War Belt  — improved draught healing and a late-tier extra starting draught.
+  Leg Armor — maximum health and defense.
+  Runic Relic — stronger skill and Legendary/Mythic Oathstrike.
+All 36 new images use one compact transparent WebP sprite atlas.
+Game benefits are fictional and do not affect fitness or recovery calculations.
+
+Training gates: Common, Uncommon and Rare have no extra training gate.
+Epic: relevant rank 4 OR 15 active training days OR 2 Heroic territories.
+Legendary: rank 7 OR 40 active training days OR 5 Heroic territories.
+Mythic: rank 10 OR 80 active training days OR 8 Heroic territories.
+Bracers: forearms/brachialis; gauntlets: forearms/biceps; cloak:
+conditioning; war belt: core; leg armor: any listed leg muscle; relic:
+discipline. A qualifying alternative is sufficient. Gate applies to equip
+and craft. Loot can still be obtained, held or sold when not yet eligible.
+Standard blacksmith tiers, silver/material costs, seals and blueprints still
+apply. New loot comes from the same expeditions and merchants (30% additional
+arsenal slot pool). No new Hearthmark cosmetics or costs.
+
+A full Mythic set of six additional slots adds at most +3 strike, +2 defense,
++9 health, +4 skill, +3 luck, +1 draught and up to +1 scouting (scouting
+caps at 3). Guard improves by up to 6 percentage points; a successful block
+can prime a +3 strike counter, guard penetration increases by up to 8 points,
+heavy/piercing mitigation up to 6%, and draught healing up to 6 points.
+Late Normal foes get a 2% HP boost, Heroic 3.5% HP and 2% attack, and Mythic
+6% HP and 4% attack (rounded). New adventures snapshot these rules.
+An active pre-7.4 expedition keeps its original stats, RNG and loot rules;
+the inventory migrates by appending empty slots without changing old IDs.
+
+Checks: JavaScript regression and targeted save / restore tests passed,
+all 78 icons rendered individually; 150 simulated no-funded-gear campaigns
+(149 cleared all Normal bosses within 40 attempts, median 13 for successes)
+and 100 simulated trained campaigns (all completed all tiers, median 36
+attempts). No trained run acquired all 13 Mythic items by campaign completion.
+These are automated simulations, not human playtests or iPhone testing.
+The new sprite atlas uses original generated art, cropped to individual
+transparent icons and optimized for offline use; existing assets retained.
+
+Earlier V7.3.1 notes follow.
+--------------------------------------------------------------
 FORGE V7.3.1 — CUSTOM LIBRARY ORGANIZATION
 The Your custom exercises section now groups custom movements by the largest
 muscle allocation using the same category order and tie-breaking rule as
