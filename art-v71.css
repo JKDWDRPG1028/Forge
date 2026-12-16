@@ -1,0 +1,22 @@
+/* V7.1 — illustrated settlement assets only. */
+.st-page canvas{image-rendering:auto}
+.st-page #stWorld,.st-page #sgMap{image-rendering:auto}
+.st-page .st-troop-art{float:right;width:76px;height:auto;max-width:26%;margin:0 0 5px 10px}
+.st-page .sg-visitor-art{float:right;width:56px;height:auto;margin:0 0 8px 10px}
+.st-page .sg-item{grid-template-columns:58px minmax(0,1fr)}
+.st-page .sg-equipment canvas{width:52px;height:52px}
+.st-page .sg-trophies canvas{width:68px;height:auto}
+.st-page .sg-building-grid canvas{max-width:160px}
+.art71-props .st-resource-icon{display:block;width:42px;height:42px;margin:0;border:none;box-shadow:none;clip-path:none;transform:none;border-radius:0;background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-repeat:no-repeat;image-rendering:auto}
+.art71-props .st-resource-icon.st-silver{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:0.0000% 0.0000%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-timber{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:33.3333% 0.0000%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-stone{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:66.6667% 0.0000%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-iron{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:100.0000% 0.0000%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-relic{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:0.0000% 33.3333%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-fish{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:33.3333% 33.3333%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-curio{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:66.6667% 33.3333%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-amber{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:100.0000% 33.3333%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-brooch{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:0.0000% 66.6667%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-chalice{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:33.3333% 66.6667%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-idol{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:66.6667% 66.6667%;border:0;clip-path:none;transform:none;height:42px;margin:0}
+.art71-props .st-resource-icon.st-heirloom{background-color:transparent;background-image:url("art-props-v71.webp");background-size:400% 400%;background-position:100.0000% 66.6667%;border:0;clip-path:none;transform:none;height:42px;margin:0}

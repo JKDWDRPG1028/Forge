@@ -79,3 +79,44 @@ One free introductory dungeon entry is available for every save; later entries s
 Original programmatically rendered pixel-art maps, portraits, equipment, buildings and dungeon scenes; turn-based chamber navigation, not a free-roaming action game. Some boss art shares sprite geometry with different themes. All gameplay assets are built into the root-level scripts, so the package remains small. No additional artwork folders. The fitness engine is unchanged.
 
 Verification: syntax and ZIP/asset checks; V6.2 world migration; V6.0/6.1 legacy migration and all V6.2 world regression tests; simulated manual dungeon choices, persistent combat turns, shared token balance, stale-action protection, retreats, defeat, all 12 Normal sites, six bosses, Heroic and Mythic gate and final boss, gear crafting and resource safeguards, companion availability, building gates, contracts and one-time visitor/quest rewards, backup restoration and conflicting storage rollback. A 60-day comparison with V5.7 (48 sessions, 12 cardio included) produced identical fitness state. Separate balance simulation used seeded token credit with only loot-earned gear and no artificially injected crafting materials; all Normal sites were completed. Native canvas scenes were rendered and reviewed. A headless Chromium launch was attempted but the actual browser executable was missing. Real iOS/Safari interaction and deployed service-worker behavior remain unverified; check the game on your device. Local device state is not tamper-proof.
+
+V7.1 — THE ILLUSTRATED NORTH
+A visual-only expansion of V7.0. The fitness, XP, readiness, recovery,
+save/restore, world progression, economy, and dungeon rules are identical.
+The V7.0 art is retained as an offline/loading fallback. The existing user
+data key and backup schema are unchanged.
+
+Fresh original pixel-art atlases were generated for eight Norse hero/companion
+characters, twelve creature sprites (six ordinary environment archetypes and
+six unique bosses), 42 equipment pieces, sixteen trading/event props, sixteen
+building/dock/longhouse pieces, eight vessel pieces, and twelve environmental
+paintings. Images were requested as detailed, recognizable grounded Nordic
+pixel art, consistent in lighting and perspective, isolated transparent
+atlas grids except for panoramic environment paintings. The finished asset
+paths are the root-level art-warriors-v71.webp, art-monsters-v71.webp,
+art-gear-v71.webp, art-props-v71.webp, art-buildings-v71.webp,
+art-ships-v71.webp, and art-scenes-v71.webp. The two relief maps and fog
+overlay are world-map-v71.webp, saga-map-v71.webp, and saga-fog-v71.webp.
+No third-party asset downloads or runtime external image services are needed.
+The seven ship hulls grow with their actual tier; equipped shield and sail
+designs are drawn on the vessels, with 20 unlockable plus one starting
+design of each. Hall level six extends the level-five great hall with
+fortified sides. Building tiers use extensions and banners; the two genders
+and six companions have consistent base looks, with equipped item artwork
+shown separately (not misleadingly painted onto their bodies). The twelve
+dungeons share six environment archetypes with unique boss sprites.
+Maps preserve the same locations and lock/unlock rules, and unknown saga
+territories are covered by fog. All artwork is local WebP with a small
+number of root-level files, cached for offline use. No cloud service needed.
+
+Installation: make and keep a current JSON export. Extract the archive and
+upload ALL individual files at the same GitHub Pages directory, replacing
+matching files. Do not change your Pages URL or delete the site's local data.
+Refresh once the deployment finishes; a previously installed shortcut may
+need to be closed and reopened for the new service worker to take over.
+The new scripts are art-atlas-v71.js and art-v71.js and art-v71.css; all
+prior gameplay scripts remain unchanged. Checks performed: legacy expedition
+and economy regression suite, saga progression/combat/backup regression suite,
+60-day fitness comparison, and native canvas render checks of every art atlas,
+both maps, all vessel tiers, cosmetic designs, boss scenes, equipment and
+buildings. A real iPhone/Safari session was not available for testing.
