@@ -1,3 +1,15 @@
+FORGE V7.3.1 — CUSTOM LIBRARY ORGANIZATION
+The Your custom exercises section now groups custom movements by the largest
+muscle allocation using the same category order and tie-breaking rule as
+Choose Exercises. Groups begin collapsed; expand any group to edit or delete
+its movements. Group expansion is retained during the current app session.
+No changes to exercise definitions, stored records, XP or game mechanics.
+
+For an existing V7.3 installation, extract the update-only ZIP and replace
+its five files in the same GitHub Pages directory. Otherwise use the full ZIP.
+Export your progress before installing; keep the same website address.
+Earlier V7.3 notes follow.
+--------------------------------------------------------------
 FORGE V7.3 — HEARTH & HERITAGE
 =============================
 Export your existing progress from Data before installing. Extract the ZIP
