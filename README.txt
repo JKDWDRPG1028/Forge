@@ -1,3 +1,38 @@
+FORGE V8.2 — THE LIVING REALM UPDATE
+====================================
+Installation: export your local progress in Data before updating.
+If you already use V8.0 or V8.1, use the smaller update-only ZIP: extract all files and upload them together to the existing GitHub Pages repository root, replacing files of the same name. For a fresh or older installation use the complete ZIP. All artwork and app files are at the ZIP root. Do not upload any personal backup JSON. Wait for Pages deployment, then reopen/reload the app; header must say v8.2. Keep your website address and browser storage. The same local save is reused automatically; restore only if needed.
+
+Game changes:
+- Sea cargo: each valuable rolls independently; material grade is rolled separately. Early base cargo stays intact; extended cargo is +30/60/110% (floor), with +5/10/15 percentage points material chance. Late-route cargo reduced to moderate inflation; specialty materials by destination; quoted expected resale value excludes crafting materials. All existing voyages keep their original rewards/timers/costs; no reduction of existing silver/items.
+- Ship and harbor gates: either the existing Discipline requirement OR logged active training days. Ship tiers 2–7 use 8/20/40/70/110/160 days; harbor slots 2 and 3 use 15/50 days. No price or XP requirement bypass. Final ship opens The Shattered Crown, a 36h route (72h fully extended before crew shortcuts), with a unique relic-oriented material bundle.
+- Trade districts: three permanent projects per settlement, costing 800/2,200/5,500 silver plus materials, at halls 4/5/6. Each stage increases that settlement's region-specific voyage bonus. The level is recorded for newly launched voyages. Settlements in eight regions have different specialty bundles. Upgrades move with relocation; no passive silver or extra cosmetic purchases.
+- Dungeons: four additional encounter families (secret cache, broken crossing, wandering trader, cursed reliquary), themed routes, four rune puzzle styles, individual boss counterplay, and more dangerous unguarded heavy hits on Heroic/Mythic. Only newly started adventures use the new rules. Original dungeons remain accessible when overgeared; difficulty is not artificially scaled to fitness or gender. Heroic and Mythic clear rewards include exclusive crafting cores (not awarded for retreat); Normal later rooms can yield iron rather than equipment. Existing gear and trophies preserved.
+- Mead hall: original 90 fictional tales intact; Keeper of the Sagas collection title and quest. Separate recurring travelers visit even after the archive is full. Six rotating visitor roles, material deals, crop requests, skald clues, smith fragments and voyage seals. Visitors wait for your decision and refresh after 24/18/12 hours by inn tier; no missed visitor penalties. Clues persist until a victorious return from the specified site, unlocking additional materials and fragments.
+- Farm: individual and bulk planting, two bone meal choices (20% faster growth or +50% of base yield, rounded up), harvest-all and pack-all. Unpacked crops fill visitor requests. No spoilage; existing crops keep their exact planted yield and maturity. New delivery accounting prevents ration duplication.
+- Blacksmith: dismantle only spare gear to get slot-specific components and iron. Forge an optional Heroic/Mythic attunement using exclusive cores and fragments. Three choices: Edge, Ward, Focus; one active across the warrior, previously purchased options permanently unlocked and reactivated free (eligible equipment required). No additional equipment slots or compulsory crafting.
+- Seven new lifetime quests (42 total), five non-expiring realm charters, separate Outer Realms oath. Charters open again seven days after claiming; abandon without penalty. Original quest IDs and oath progress remain.
+- Fitness app code, exercise planner, training XP, readiness, recovery, cardio credit (1:1 subject to previous caps), token cost (100 eligible XP), cosmetics and Hearthmarks unchanged. Existing data and artwork retained. New game screens reuse the original Norse art assets; no large images added.
+
+Validation:
+- Actual state-changing test actions and persistent reloads: V8.1 active voyage and dungeon preserved byte-for-byte across update; grandfathered voyage paid once; 5,080 new voyage configurations validated; strict rejection of altered quantity/time/grade/provision; costs, crops, visitor requests, charters, clue redemption, salvage, attunement switching, new and old quest claims, all game tabs rendered using a DOM test harness. Cardio 1:1 and both training day gates exercised; original fishing / 96h Hearthmark logic and all 90 lore entries checked; visitors continue after 90.
+- Prepared high-level fixture completed all 12 Outer Realms sites on all three difficulties through production save-validating actions; Mythic can require retries. This is a capability test, not a prediction of fresh player success.
+- 18 seeded simulations: 9 twice-daily 180-day accounts, 3 once-daily 180-day accounts, 6 twice-daily 365-day accounts. 4,350 simulated days. Fresh saves; production training and game actions, with rendering and disk writes stubbed for speed and full backup validation at snapshots. Simulated cardio-only, strength-only and mixed workouts, mixed hypothetical existing Discipline habits. No injected loot or gear in long simulations. New purchase policy uses extra wealth for projects and founding (up to four settlements in year-one simulations), plus optional charters, visitor trades and reforging. Comparison with earlier audit is indicative, not a controlled same-spending experiment. Actual experience varies with decisions and random loot.
+- Browser executable could not launch in the available environment. Logic, saved-state and generated DOM markup verified; actual mobile layout and live GitHub deployment were not tested.
+
+
+180 days, median of 3 per profile:
+  cardio: ship tier 5/7, silver 162, settlements 1, projects 0, visits 10, dungeon clears 14, defeats 0.
+  mixed: ship tier 6/7, silver 1061, settlements 3, projects 5, visits 39, dungeon clears 49, defeats 1.
+  lifting: ship tier 5/7, silver 149, settlements 3, projects 5, visits 36, dungeon clears 55, defeats 4.
+
+365 days, median of 2 per profile:
+  cardio: ship tier 6/7, silver 1568, settlements 1, projects 2, visits 17, dungeon clears 24, defeats 0.
+  mixed: ship tier 7/7, silver 20283.5, settlements 4, projects 9, visits 90.5, dungeon clears 62, defeats 1.5.
+  lifting: ship tier 7/7, silver 27526, settlements 4, projects 10, visits 91, dungeon clears 76.5, defeats 15.
+
+NOTE: A full copy of the prior release notes follows for reference.
+
 FORGE V8.1 — CARDIO EMBARKMENT CREDIT
 - Each earned cardio conditioning XP now contributes one full embarkment XP for Einherjar and Valkyrie alike.
 - Existing 60 conditioning XP/day and shared 400 embarkment XP/day caps remain; 100 eligible XP = one embarkment token.
