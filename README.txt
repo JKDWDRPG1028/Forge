@@ -1,3 +1,9 @@
+FORGE V8.2.1 — LOOT VARIETY PATCH
+=================================
+For V8.2 users: the small update-only ZIP contains all seven changed files. Extract them and upload together to the root of your existing GitHub Pages repository. Replace matching files; keep all other files. For older installations use the complete ZIP. Export progress first. Reopen/reload until the header says v8.2.1. Do not upload your personal save JSON.
+20 new valuables in six existing rarity buckets. Existing six valuables remain. New voyages and dungeons use the expanded pool; each existing reward roll keeps its original grade, quantity, material chance, and silver value. Dungeon rarity availability remains as before. Existing in-flight voyages and active dungeon runs retain their original loot. New variants can be sold individually or via Sell all valuables in Trading hall; unowned variants are hidden to keep the interface compact. Existing grade icons are reused. No treasury codex, new currencies, tabs, images, mechanics, XP changes, or upgrade cost changes.
+ 
+Previous V8.2 release notes (unchanged except use the V8.2.1 installation instructions above):
 FORGE V8.2 — THE LIVING REALM UPDATE
 ====================================
 Installation: export your local progress in Data before updating.
