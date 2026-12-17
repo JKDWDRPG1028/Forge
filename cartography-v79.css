@@ -1,0 +1,10 @@
+/* V7.9: Parchment charts. Existing destination buttons remain accessible. */
+.st-map-scroll,.sg-chart-scroll{background:#a58d6c;border:2px solid #967349;border-radius:5px;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sg-chart-scroll{max-height:70vh}
+.sg-chart-scroll .sg-world{max-width:none;overflow:hidden;border:0;border-radius:0;aspect-ratio:480/260}
+.sg-chart-scroll .sg-world canvas{width:100%;height:100%;display:block}
+.sg-chart-zoom{justify-content:flex-end;margin:4px 0 7px;gap:6px}
+.sg-chart-zoom button{min-width:48px}
+.st-map-pin,.sg-world .sg-pin{background:#ecd2a7;color:#38281b;border-color:#523825;box-shadow:0 1px 0 1px #f2d8aa,0 2px 3px #322418a6}
+.st-map-pin.owned,.sg-world .sg-pin.cleared{background:#d8ac64;color:#271908}
+.st-map-pin.picked,.sg-world .sg-pin.picked{outline:2px solid #fff5d5;outline-offset:2px}

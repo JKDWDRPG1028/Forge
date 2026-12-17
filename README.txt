@@ -1,3 +1,146 @@
+FORGE V7.9 — THE CARTOGRAPHER'S ATLAS
+=====================================
+Art-only expansion: all three maps (16 settlement sites, 12 Uncharted
+North sites, and 12 Outer Realms sites) have newly generated high-detail
+hand-inked Norse charts on aged parchment, with coastal contours,
+mountains, forests, rivers, ruins, villages, ships and compass roses.
+Live game names, clickable numbered markers, ownership/clear states,
+chapter gates and route lines remain separate from the art. Adventure
+maps now offer 1x / 1.5x / 2x scrollable zoom. Settlement zoom continues
+to work. Unknown adventure regions retain the faded parchment fog;
+unlocked map sectors alone reveal full ink detail. The original IDs,
+saved game data, costs, quests, training, unlock chains and all gameplay
+are unchanged. Small display-only marker offsets align a handful of
+coastal locations with the illustrated landforms.
+
+New art files: world-parchment-v79.webp, north-parchment-v79.webp,
+outer-parchment-v79.webp (1440px wide). Created using the built-in image
+generator, with each original map as a geographic reference and the
+user's parchment map solely as a stylistic reference. Prompt:
+"Restyle the original geography as a hand-drawn medieval Norse field
+chart: aged tan parchment, crisp black-brown pen-and-ink, traced shores,
+hatched cliffs, clustered pines, crosshatched peaks, rivers, ruins,
+Nordic longhouses and ships, compass rose. Preserve the original relative
+islands and terrain, landscape framing; no labels or UI pins."
+The generated artwork is compressed to local WebP and cached offline.
+Dynamic labels are rendered at runtime (all settlement labels where
+space permits; adventure labels at zoomed scales, selected at overview).
+
+Validation: all three maps and their fog, labels and lines rendered in
+native canvas. V7.8 adventure regression (migration, quests, all 36
+new-region difficulty/site combinations, rewards and reload) passed.
+No real mobile browser test was possible because the Chromium binary
+was missing in the local testing environment.
+
+INSTALLATION: export your current FORGE data. When already on V7.8,
+extract the update-only ZIP and upload every individual file into your
+current GitHub Pages repository, replacing matching filenames. Use the
+full ZIP otherwise. No subdirectories. After deployment, refresh or
+close/reopen the home-screen shortcut. Keep the same Pages URL.
+Old version-specific artwork/scripts may remain in the repository.
+
+FORGE V7.8 — BEYOND THE HORIZON
+================================
+Adventure expansion: 24 sites (12 original + 12 Outer Realms), 12 bosses,
+35 one-time saga milestones and 72 site/difficulty combinations. Clear
+The Last Horizon to discover the Outer Realms, then follow its branching
+map. The added areas contain 8–12 chambers, additional mandatory combat,
+stronger enemies and six new named bosses with distinct attack sequences.
+Map and fog art are new procedural relief graphics; existing dungeon
+environment art and boss sprites are reused as themed color variants.
+The original 12 sites retain their earlier encounter engine and loot rules.
+The original 12-site Mythic Legacy oath remains intact.
+
+Quest examples: bosses 2 -> 4, sites discovered 8 -> 16, chambers 50 -> 175,
+enemies 15 -> 50, equipment recovered 6 -> 20, crafts 3 -> 10,
+dungeon clears 5 -> 15 and 50 -> 125. The new lifetime challenges extend
+to 250 dungeon clears and 1,000 explored chambers. All quests are grouped
+in collapsible sections. First Steps and Steady Oath retain their targets.
+Some reward amounts increase with the new requirements; earned/claimed
+old milestone IDs retain their original requirements and reward amounts.
+Old unclaimed but already achieved quests remain claimable at the original
+amount; previously claimed rewards cannot be collected again. All new
+quests track lifetime counters, including existing history. Save migration
+extends the site and mastery arrays with 12 zero entries; no changes to
+old workouts, XP, recovery, equipment, settlement balances or active runs.
+New late-game Normal/Heroic boss signature loot caps at Legendary;
+Mythic signature loot can reach Mythic. Entry token costs are unchanged.
+
+Tests: V7.7 active run + old quest migration, repeat-claim protection,
+new map unlocking, the 36 new site/difficulty combinations, and 5 seeded
+end-to-end campaigns using earned equipment/coins (72 clear combinations,
+83–97 total runs including defeats). Existing equipment, micro-training,
+custom movement, collapsible equipment, recovery/activity and crop/voyage
+economy regression suites passed. Actual iOS browsing was not tested.
+INSTALLATION: Export your current data first. Extract either the full ZIP
+or, when already on V7.7, the update-only ZIP. Upload all extracted
+files directly into the existing repository, replacing matching files.
+Do not change your Pages URL or clear the browser's local data. Wait for
+deployment, refresh, and close/reopen the home-screen shortcut if needed.
+
+FORGE V7.7 — VOYAGE & CONSTRUCTION ECONOMY
+==========================================
+Extended voyage reward balance:
+  Time extension     Additional valuables     Material discovery chance
+  Standard           none                     original
+  +25%               +35% (floor)             base +5 percentage points
+  +50%               +75% (floor)             base +10 percentage points
+  +100%              +150% (floor)            base +15 percentage points
+Material chance is capped at 95%. Valuable cargo is the base quantity plus
+the rounded-down bonus, and all valuables retain the one rolled rarity.
+Material bundle sizes, rarity odds, regional goods, voyage seals, route
+eligibility, crew speed bonuses and 1-token entry are unchanged.
+Choices with zero additional cargo remain disabled. The UI previews the
+exact cargo count, materials probability, duration and ration cost.
+Ration cost still uses the existing time and extra cargo formula, so more
+cargo costs somewhat more food; archive discounts remain 10/15/20%.
+
+Example: a tier-6 Drakkar on the Far Northern Sea (24h base, 14 cargo)
+now carries 14/18/24/35 valuables, with material chance 80/85/90/95%.
+At max extension it travels for 48h without crew, consumes 55 sea rations
+(44 at the maximum archive discount), and returns 35 valuables rather
+than 28. All V7.6/V7.6.1 voyages already launched keep their exact old
+duration, ration payment and original rolled cargo. New extensions
+snapshot rewardVersion 2; the validator also accepts the original
+unversioned voyage reward schema. No save migration deducts resources.
+
+Construction and ship upgrades: starter hall, dock, ship, farm, inn,
+first adventure building tier and starter extra slot/skiff retain their
+old prices. Later upgrades increase timber/stone/iron progressively
+from about 25% to 100% (rounded to whole materials); exact amounts are
+shown in the build interface. Hall of Gods costs 28 timber, 24 stone,
+16 iron and its original 2 relics (was 14/12/8/2). Jarl's Flagship costs
+72 timber, 40 iron and original 2 relics (was 36/20/2). Upgrade prices
+for mid and late docks, 3rd embarkment capacity, farms and mead halls
+are raised too. Adventure buildings tiers 2 and 3 require 25% and 50%
+more ordinary materials, rounded up. Silver and relic requirements,
+discipline gates, equipment crafting costs, market exchange prices,
+cosmetic currency and existing owned upgrades remain intact.
+No workout, recovery, XP, dungeon combat or art changes.
+
+Verification: automated V7.6.1 active extended voyage/active dungeon,
+crops, lore, workouts and save/reload preservation; exact old and new
+voyage claims, malformed snapshot rejection, 1,536 valid route/tier/
+extension/rarity/material combinations, material odds and archive
+discount, exact upgrade cost enforcement. Training, micro-training,
+custom exercises, Hearthmarks, cosmetics, arsenal and collapse suites
+also passed. A small illustrative progression simulation (3 seeds,
+starting with no silver/materials/food, using legitimate voyage/market/
+farm actions, but supplied training-token and discipline fixtures)
+reached the flagship in 34-35 standard voyages or 30-33 voyages with
+extended departures when provisioned. This tests economy feasibility,
+not real workout or expected player completion times. No actual iPhone
+browser or live GitHub Pages deployment tested.
+
+Installation: export progress first. If using V7.6 or V7.6.1, extract
+the update-only ZIP and upload all seven individual root-level files
+to your existing GitHub Pages directory. It includes the V7.6.1 Push
+art for users updating directly from V7.6. If using an earlier version,
+use the full release ZIP. Keep the same URL and browser storage.
+All scripts and artwork are flat and included. Refresh or reopen
+after deployment; export a new backup after V7.7 loads. Older app
+versions cannot validate new active V7.7 extended voyage snapshots.
+
 FORGE V7.6.1 — PUSH ART REFINEMENT
 ================================
 Visual-only adjustment: the Push artwork now depicts a standing stone-weighted
