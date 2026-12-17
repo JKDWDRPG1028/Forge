@@ -1,3 +1,10 @@
+FORGE V8.1 — CARDIO EMBARKMENT CREDIT
+- Each earned cardio conditioning XP now contributes one full embarkment XP for Einherjar and Valkyrie alike.
+- Existing 60 conditioning XP/day and shared 400 embarkment XP/day caps remain; 100 eligible XP = one embarkment token.
+- Existing saves: recorded cardio embarkment credits are topped up to the new rate using available daily cap headroom. No duplicate top-ups, no lost balances, no change to already-spent tokens. Older cardio records with no recorded credit are not retroactively credited.
+- Muscle XP, leg bonus rules, workout planning, recovery, settlements, and saved custom exercises otherwise remain unchanged.
+- If already on V8.0, extract the update-only ZIP and upload the root-level files to the same GitHub Pages repository. Back up current progress first. No restore is required for users who already imported their expanded exercise save.
+
 FORGE V8.0 — WORKOUT ARCHITECT UPDATE
 - Recommend order now plans around movement patterns, complexity, estimated synergist fatigue and readiness, with an explicit first-lift muscle priority.
 - Auto-selection favors below-target weekly volume and avoids excessive same-pattern variants. Review the recommendation before training.
