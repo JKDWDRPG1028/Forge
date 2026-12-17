@@ -1,3 +1,12 @@
+FORGE V8.0 — WORKOUT ARCHITECT UPDATE
+- Recommend order now plans around movement patterns, complexity, estimated synergist fatigue and readiness, with an explicit first-lift muscle priority.
+- Auto-selection favors below-target weekly volume and avoids excessive same-pattern variants. Review the recommendation before training.
+- Existing Custom entries appear in the relevant split by largest assigned muscle (explicit full-body movements remain in Custom). Custom shows all entries.
+- Remaining-session reassessment uses actual logged work and original priority, preserves finished/performed exercise positions and resistance modes.
+- No changes to XP, recovery timer formula, progression or settlement systems.
+- The separately supplied private expanded backup contains new exercises. Restore locally in Data; do NOT upload a private backup to GitHub. Public app files contain no personal records.
+- Muscle percentages are estimated game allocations, not measured activation. Recommendations are heuristics, not medical clearance or a guarantee of optimal training.
+
 FORGE V7.9 — THE CARTOGRAPHER'S ATLAS
 =====================================
 Art-only expansion: all three maps (16 settlement sites, 12 Uncharted
