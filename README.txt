@@ -1,3 +1,15 @@
+FORGE V8.3 — REALM INTERFACE UPDATE
+====================================
+If you already have V8.2.1, use the small update-only ZIP: extract all files and upload to your existing GitHub Pages repository root together, replacing files of the same name. If using any older version, use the full ZIP. Export progress in Data first. Reopen/reload until the app reads v8.3. Use the same site address and browser. Never upload a personal JSON backup to GitHub.
+
+What's changed (interface only):
+- New Game Home: the most relevant ready action appears first; other pending actions stay in a collapsible list. With nothing to claim, the dashboard suggests a context-sensitive existing activity (first dungeon, affordable upgrade, eligible equipment, free vessel, available quest, etc.). All recommendations are optional and use existing requirements. No auto-reward, auto-training, or new gameplay systems.
+- Six clearly labeled game destinations: Home, Adventure (dungeons, equipment, companions), Harbor (voyages, fleet, fishing), Village (buildings, farm, mead hall, world map), Trade (market, gallery), Records (quests, saga, world journal).
+- Smaller app navigation while playing, with Train, Game Home, and all other app tabs accessible via a menu. Original navigation returns outside the game. Existing artwork, maps and Norse colors unchanged.
+- Reduced duplicate panels: construction and regional projects in Buildings, trading and adventure visitor in Market, warrior blessings and crafting in Equipment. Farm and inn upgrade panels and saga archive collapse after unlocking; individual trades start closed. No features removed.
+- All stored data, transactions, XP, equipment stats, loot rates, difficulty, currency and recovery rules unchanged. Original data format and V8.2.1 loot expansion preserved. Tested migration and all game destinations with existing saves and fresh placement, as well as existing game and training regression suites. Mobile CSS designed for narrow screens; live physical-device rendering not verified because browser executable was unavailable.
+
+Previous V8.2.1 release notes (use V8.3 installation instructions above):
 FORGE V8.2.1 — LOOT VARIETY PATCH
 =================================
 For V8.2 users: the small update-only ZIP contains all seven changed files. Extract them and upload together to the root of your existing GitHub Pages repository. Replace matching files; keep all other files. For older installations use the complete ZIP. Export progress first. Reopen/reload until the header says v8.2.1. Do not upload your personal save JSON.
