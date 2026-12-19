@@ -1,0 +1,10 @@
+.f84-martial .f84-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.f84-martial .f84-picker button{min-width:0;padding:10px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;overflow-wrap:anywhere;min-height:70px}
+.f84-martial .f84-picker button b{font-size:.9rem}
+.f84-martial .f84-picker button small{font-size:.75rem;color:inherit}
+.f84-martial .f84-status{margin:12px 0}.f84-martial .f84-status .bar{margin-top:6px}
+.f84-martial select{display:block;width:100%;margin:6px 0}
+.f84-martial .f84-start{width:100%;margin-top:12px;min-height:44px}
+.f84-martial .f84-clock{font-size:2.4rem;font-weight:650;color:#e7bc77}
+.f84-martial .f84-controls{margin-top:14px}.f84-martial .f84-controls button{min-height:44px}
+.f84-recovery{border-top:1px solid #665038;padding-top:12px;display:flex;align-items:flex-start;flex-direction:column;gap:8px}

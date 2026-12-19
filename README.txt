@@ -1,3 +1,38 @@
+FORGE V8.4 — MARTIAL ARTS & GRIP
+================================
+For V8.3 users: export progress in Data, extract the small update-only ZIP, and
+upload all eight root-level files together to the existing GitHub Pages repo.
+Replace files with matching names and leave everything else in place.
+For earlier versions or a fresh install, use the complete ZIP.
+Do not upload your private JSON data. Reopen/reload after deployment until the
+header says v8.4. Use the same site address and browser storage.
+
+Train > Martial Arts & Grip (collapsed by default).
+Wooden Dummy and Rice Bucket: 8 embarkment XP per full active minute.
+Iron Palm: Bean bag 5, Rock bag 10, Solid stone 15, Steel plate 20 XP/minute.
+These are user-selected game scoring values, not physiological measures or
+recommended training progressions. Striking rigid surfaces is not advised.
+No daily cap for these three activities. Gym/cardio XP limits remain unchanged,
+and martial credits do not consume the gym/cardio cap. Tokens still require
+100 XP. No WDPI, IPPI, new achievements, new muscle XP or rank system.
+Pause/resume/finish/discard; background elapsed time persists until paused.
+Confirm before saving; if accidentally left running, discard rather than
+record false time. Only whole active minutes in a finished session earn XP;
+shorter durations are still logged. A timed session of at least one active
+minute counts toward Hearthmark activity and existing active-day game gates.
+Lifetime activity totals, Iron Palm medium-specific totals, Calendar WD/IP/Grip
+markers and completed logs are saved with the existing local JSON data.
+Soreness readiness and recovery journal are accessible; no arbitrary recovery
+countdown or hypertrophy XP is inferred from practice duration.
+
+Verification: automated migration, six rates, uncapped same-day XP, existing
+cardio/gym cap, active timer reload, pause/resume, discard, duplicate prevention,
+validation, calendar, progress, Hearthmark and game regressions all passed.
+The mobile layout is responsive CSS; live browser rendering could not be
+tested in this environment because the Chromium executable was unavailable.
+The update has not been deployed to the repository.
+
+Previous V8.3 release notes (use v8.4 installation instructions above):
 FORGE V8.3 — REALM INTERFACE UPDATE
 ====================================
 If you already have V8.2.1, use the small update-only ZIP: extract all files and upload to your existing GitHub Pages repository root together, replacing files of the same name. If using any older version, use the full ZIP. Export progress in Data first. Reopen/reload until the app reads v8.3. Use the same site address and browser. Never upload a personal JSON backup to GitHub.
