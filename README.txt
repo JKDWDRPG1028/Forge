@@ -1,3 +1,36 @@
+FORGE V8.5 — PREVIOUS MARTIAL ARTS TRAINING
+===========================================
+For V8.4 users: export progress in Data, extract the small update-only ZIP,
+and upload all five root-level files together into the existing GitHub Pages
+repository. Replace files with matching names and keep other files in place.
+For an earlier version or a fresh installation, use the complete ZIP.
+Never upload private JSON backups to GitHub. Reopen/reload until the header
+shows v8.5. Keep the same site address and browser storage.
+
+Train > Martial Arts & Grip > Add or edit previous training.
+Alternatively, open Progress > Martial Arts & Grip.
+Enter cumulative previous minutes for Wooden Dummy and Iron Palm, excluding
+any practice already logged by a FORGE timer. Save replaces the prior totals
+rather than incrementing them, preventing duplicate entries on repeat saves.
+Enter 0 to clear a prior total. Both previous and timed minutes are included in
+lifetime time and individual training levels; the two disciplines are separate.
+Past time is an aggregate (no invented dates or Iron Palm medium split).
+No tokens, Embarkment XP, activity days, Hearthmarks, PRs, muscle XP, recovery
+deadlines or other game rewards result from saving prior minutes.
+The exact Path of Mastery v11 level curve is used: required total minutes for
+level L = 25 * L * (L + 3), from level 0 to 100, with level progress bars.
+For example, level 8 begins at 2,200 minutes; level 9 begins at 2,700 minutes.
+The game still rewards actual completed timers exactly as in v8.4;
+the separate time-based levels do not affect overall Warrior progression.
+Prior totals are included in the local save and JSON export/restore.
+
+Verification: migration, all level boundaries, repeat/revised/cleared totals,
+backup validation, previous-only game isolation, newly completed timer rewards,
+martial timer and existing game-credit regressions passed. Mobile CSS is
+responsive, but a live browser render was unavailable in this environment.
+This ZIP has not been deployed.
+
+Previous V8.4 release notes (use v8.5 installation instructions above):
 FORGE V8.4 — MARTIAL ARTS & GRIP
 ================================
 For V8.3 users: export progress in Data, extract the small update-only ZIP, and
